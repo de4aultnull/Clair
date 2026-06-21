@@ -1,2 +1,2 @@
 # Clair
-Clair: Open-source, privacy-first age verification.
+Clair: Open-source, privacy-first age verification
